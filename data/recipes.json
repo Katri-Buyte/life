@@ -4205,6 +4205,546 @@
         "fiber": 6
       },
       "macrosEstimated": "partial"
+    },
+    {
+      "id": "grilled-chicken-alfredo-pasta",
+      "title": "Grilled chicken alfredo pasta",
+      "category": "mains",
+      "description": "Meal prep pasta: herb-seasoned seared chicken over fettuccine in a lighter creamy sauce of evaporated milk, cream cheese and parmesan.",
+      "added": "2026-11-30",
+      "servings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "tags": [
+        "chicken",
+        "pasta",
+        "meal prep",
+        "high protein"
+      ],
+      "source": {
+        "name": "Jo and Bart Prep on Facebook",
+        "url": "https://www.facebook.com/reel/1453218412914038"
+      },
+      "image": "images/grilled-chicken-alfredo-pasta.jpg",
+      "ingredients": [
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "chicken breast",
+          "note": "cubed",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Chicken"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "Italian herbs",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tsp",
+          "item": "dried parsley",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "chilli flakes",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tsp",
+          "item": "garlic powder",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Chicken"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "olive oil",
+          "group": "Chicken"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "item": "reduced-fat butter",
+          "note": "used 5 g at a time",
+          "group": "Chicken"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "white onion",
+          "note": "chopped",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "garlic",
+          "note": "chopped, about 1 tbsp",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "Italian herbs",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "dried parsley",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "chilli flakes",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "tomato passata",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 300,
+          "unit": "ml",
+          "item": "light evaporated milk",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 130,
+          "unit": "g",
+          "item": "cream cheese",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "parmesan",
+          "note": "grated",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "reserved pasta water",
+          "note": "as needed",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 210,
+          "unit": "g",
+          "item": "fettuccine",
+          "note": "dry weight",
+          "group": "Pasta"
+        }
+      ],
+      "steps": [
+        "Season the chicken with the salt, herbs, parsley, chilli, garlic powder, paprika and olive oil.",
+        "Cook the pasta for 7 to 8 minutes until al dente. Keep about 60 ml of the pasta water, then drain.",
+        "Melt 5 g butter in a pan. Sear half the chicken for 3 to 4 minutes per side until cooked through. Add another 5 g butter, toss and set aside. Repeat with the rest of the chicken and butter.",
+        "In the same pan, soften the onion and garlic for 5 minutes. Add the sauce spices and cook for 1 minute.",
+        "Add the passata and simmer for 5 minutes. Stir in the evaporated milk, cream cheese and parmesan until creamy.",
+        "Toss the pasta with the sauce, adding pasta water if needed. Divide into 4 containers and top with the chicken."
+      ],
+      "notes": "Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 595,
+        "protein": 59,
+        "carbs": 50,
+        "fat": 16,
+        "fiber": 3
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "chicken-egg-salad-smash",
+      "title": "Chicken and egg salad smash",
+      "category": "salads-sides",
+      "description": "Shredded rotisserie chicken and boiled eggs with gherkins, sun-dried tomatoes and dill in a creamy blended cottage cheese and mustard sauce.",
+      "added": "2026-11-30",
+      "servings": 5,
+      "prepMinutes": 20,
+      "cookMinutes": 10,
+      "tags": [
+        "chicken",
+        "eggs",
+        "high protein",
+        "no cook",
+        "lunch"
+      ],
+      "source": {
+        "name": "Ruby Ch on Facebook",
+        "url": "https://www.facebook.com/reel/1161367886371600"
+      },
+      "image": "images/chicken-egg-salad-smash.jpg",
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rotisserie chicken",
+          "note": "shredded, skin removed"
+        },
+        {
+          "qty": 5,
+          "unit": "",
+          "item": "eggs",
+          "note": "boiled"
+        },
+        {
+          "qty": 1,
+          "unit": "bunch",
+          "item": "spring onions",
+          "note": "chopped"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "sun-dried tomatoes",
+          "note": "8 to 9, chopped"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "gherkins",
+          "note": "4 to 5, chopped"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "fresh dill",
+          "note": "a handful, chopped"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "parmesan",
+          "note": "grated"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "low-fat cottage cheese",
+          "note": "blended smooth",
+          "group": "Sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "English mustard",
+          "group": "Sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "mayonnaise",
+          "group": "Sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "honey",
+          "note": "to taste",
+          "group": "Sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "granulated garlic",
+          "group": "Sauce"
+        }
+      ],
+      "steps": [
+        "Boil the eggs for about 10 minutes, cool them under cold water and peel.",
+        "Shred the chicken into a large bowl. Add the eggs, spring onions, sun-dried tomatoes, gherkins, dill and parmesan.",
+        "Blend the cottage cheese until smooth, then mix in the mustard, mayonnaise, garlic and a little honey to taste.",
+        "Pour the sauce over the bowl and chop or smash everything together until creamy. Taste and season."
+      ],
+      "notes": "The post lists only the ingredients, so the steps here are worked out from the ingredient list, and 5 servings is an estimate worked back from its figures (about 420 kcal and 47 g protein per serving). Carbs, fat and fibre are estimated. Good on toast, in a wrap or on its own.",
+      "macros": {
+        "calories": 420,
+        "protein": 47,
+        "carbs": 5,
+        "fat": 22,
+        "fiber": 1
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "potato-sausage-egg-bake",
+      "title": "Crispy potato breakfast egg bake",
+      "category": "breakfast",
+      "description": "Meal prep breakfast: a crispy smashed potato base topped with sausage-spiced lean beef mince, eggs, cherry tomatoes and cheese, baked and cut into 6.",
+      "added": "2026-11-30",
+      "servings": 6,
+      "prepMinutes": 15,
+      "cookMinutes": 80,
+      "tags": [
+        "beef",
+        "eggs",
+        "meal prep",
+        "high protein",
+        "one dish"
+      ],
+      "source": {
+        "name": "Adam Wolfe Fitness on Facebook",
+        "url": "https://www.facebook.com/reel/1438336127737220"
+      },
+      "image": "images/potato-sausage-egg-bake.jpg",
+      "ingredients": [
+        {
+          "qty": 900,
+          "unit": "g",
+          "item": "extra-lean beef mince",
+          "note": "about 4 to 5% fat"
+        },
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "baby potatoes"
+        },
+        {
+          "qty": 6,
+          "unit": "",
+          "item": "large eggs"
+        },
+        {
+          "qty": 480,
+          "unit": "ml",
+          "item": "liquid egg whites"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "cherry tomatoes",
+          "note": "halved"
+        },
+        {
+          "qty": 110,
+          "unit": "g",
+          "item": "reduced-fat cheddar",
+          "note": "grated"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "parmesan",
+          "note": "freshly grated"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "spring onions",
+          "note": "thinly sliced"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt, pepper and cooking spray",
+          "note": "for the potatoes"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "rubbed sage",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "garlic powder",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "onion powder",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "smoked paprika",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "dried thyme",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "black pepper",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "chilli flakes",
+          "note": "optional",
+          "group": "Sausage seasoning"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Sausage seasoning"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 220°C. Boil the baby potatoes for 15 to 20 minutes until fork-tender, then drain well.",
+        "Put the potatoes in a greased baking dish (about 23 x 33 cm) and smash them into an even layer. Spray lightly with oil, season with salt and pepper and bake uncovered for 20 to 25 minutes until golden and crispy.",
+        "Meanwhile, brown the mince in a pan over medium-high heat with all of the sausage seasoning.",
+        "Take the potatoes out and turn the oven down to 190°C. Whisk the eggs with the egg whites and pour evenly over the potatoes.",
+        "Add the cooked mince, then the cherry tomatoes. Scatter over the cheddar, then the parmesan.",
+        "Bake uncovered for about 35 minutes, until the eggs are set in the middle (71°C).",
+        "Rest for 5 to 10 minutes, top with the spring onions and cut into 6 portions."
+      ],
+      "notes": "Converted from US measures (2 lb beef, 28 oz potatoes, cups of egg whites, tomatoes and cheese; 425°F and 375°F), rounded to amounts sold in Greece, so the macros may differ slightly. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 467,
+        "protein": 55,
+        "carbs": 22,
+        "fat": 16,
+        "fiber": 2
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "protein-chocolate-cake",
+      "title": "High-protein chocolate cake",
+      "category": "sweets",
+      "description": "A flourless chocolate cake made from eggs, skimmed milk powder, Greek yogurt and dark cocoa, with a thick protein yogurt frosting.",
+      "added": "2026-11-30",
+      "servings": 8,
+      "prepMinutes": 15,
+      "cookMinutes": 50,
+      "tags": [
+        "high protein",
+        "chocolate",
+        "baking",
+        "no flour"
+      ],
+      "source": {
+        "name": "Kai Yu on Facebook",
+        "url": "https://www.facebook.com/reel/4514731932097477"
+      },
+      "image": "images/protein-chocolate-cake.jpg",
+      "ingredients": [
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "eggs",
+          "group": "Cake"
+        },
+        {
+          "qty": 480,
+          "unit": "g",
+          "item": "skimmed milk powder",
+          "note": "4 US cups",
+          "group": "Cake"
+        },
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "0% Greek yogurt",
+          "note": "2 US cups",
+          "group": "Cake"
+        },
+        {
+          "qty": 2.5,
+          "unit": "tsp",
+          "item": "baking powder",
+          "group": "Cake"
+        },
+        {
+          "qty": 90,
+          "unit": "g",
+          "item": "dark cocoa powder",
+          "note": "1 US cup",
+          "group": "Cake"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt",
+          "note": "a pinch",
+          "group": "Cake"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "zero-calorie sweetener",
+          "note": "optional, to taste",
+          "group": "Cake"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "0% Greek yogurt",
+          "group": "Frosting"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "casein protein powder",
+          "note": "2.5 scoops; a whey and casein blend works",
+          "group": "Frosting"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "extra frosting and melted chocolate chips",
+          "note": "optional, not in the macros",
+          "group": "To finish"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 160°C and line a cake tin.",
+        "Mix all the cake ingredients in a bowl until smooth and pour into the tin.",
+        "Bake for about 50 minutes, checking now and then so it does not overcook.",
+        "Let the cake cool completely. Mix the frosting ingredients and spread over the cake.",
+        "Cut into 8 slices."
+      ],
+      "notes": "The post measures in US cups and scoops; the gram amounts here are conversions, so weigh the milk powder and cocoa and adjust if the batter looks too stiff or too loose. The post does not give a tin size. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 390,
+        "protein": 42,
+        "carbs": 45,
+        "fat": 6,
+        "fiber": 3.5
+      },
+      "macrosEstimated": "partial"
     }
   ]
 }
