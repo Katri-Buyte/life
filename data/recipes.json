@@ -4011,6 +4011,200 @@
         "fiber": 3
       },
       "macrosEstimated": "partial"
+    },
+    {
+      "id": "butter-chicken-pasta",
+      "title": "Butter chicken pasta",
+      "category": "mains",
+      "description": "One-dish meal prep: spiced yogurt chicken thighs baked in a butter chicken tomato sauce, then stirred through protein penne with evaporated milk and cream cheese.",
+      "added": "2026-11-30",
+      "servings": 5,
+      "prepMinutes": 15,
+      "cookMinutes": 35,
+      "tags": [
+        "chicken",
+        "pasta",
+        "meal prep",
+        "high protein",
+        "one dish",
+        "freezer friendly"
+      ],
+      "source": {
+        "name": "Panacea Palm on Facebook",
+        "url": "https://www.facebook.com/reel/1676931864173837"
+      },
+      "image": "images/butter-chicken-pasta.jpg",
+      "ingredients": [
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "boneless skinless chicken thighs",
+          "note": "trimmed and diced",
+          "group": "Marinade"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "0% Greek yogurt",
+          "group": "Marinade"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "lemon",
+          "note": "juice only",
+          "group": "Marinade"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "grated ginger",
+          "group": "Marinade"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "garlic cloves",
+          "note": "grated",
+          "group": "Marinade"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "garam masala",
+          "group": "Marinade"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "turmeric",
+          "group": "Marinade"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "cumin",
+          "group": "Marinade"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Marinade"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Marinade"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "chilli powder",
+          "group": "Marinade"
+        },
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "tomato passata",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "tomato paste",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "butter",
+          "note": "melted",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "sugar or honey",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "onion powder",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "garam masala",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Butter chicken sauce"
+        },
+        {
+          "qty": 350,
+          "unit": "g",
+          "item": "protein penne",
+          "note": "dry weight",
+          "group": "Add after cooking"
+        },
+        {
+          "qty": 180,
+          "unit": "ml",
+          "item": "light evaporated milk",
+          "group": "Add after cooking"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "light cream cheese",
+          "group": "Add after cooking"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "fresh coriander",
+          "note": "optional, to finish",
+          "group": "Add after cooking"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "single cream",
+          "note": "optional, to finish",
+          "group": "Add after cooking"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 180°C fan (200°C without fan).",
+        "Mix the marinade ingredients in a baking dish, add the diced chicken and coat well.",
+        "Mix in the passata, tomato paste, melted butter, sugar or honey, onion powder, garam masala, paprika and salt until everything is combined. Wipe down the sides of the dish so nothing burns on.",
+        "Bake uncovered for 30 to 35 minutes, stirring halfway, until the chicken reaches 75°C in the middle and the sauce is deep orange.",
+        "While it bakes, boil the pasta in salted water until al dente. Save a mug of the pasta water.",
+        "Take the dish out and let it rest for 1 to 2 minutes. Stir in the evaporated milk and cream cheese until creamy, then add the cooked pasta, loosening with a splash of pasta water if needed.",
+        "Top with coriander and divide into 5 portions."
+      ],
+      "notes": "Keeps in the fridge for 5 to 6 days; reheat in the microwave, covered with a damp paper towel, for 2 to 3 minutes, then stir well. It also freezes; give it 2 to 3 minutes longer in the microwave. Protein pasta (such as Barilla Protein+) is what the macros are based on. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 521,
+        "protein": 46,
+        "carbs": 53,
+        "fat": 11,
+        "fiber": 6
+      },
+      "macrosEstimated": "partial"
     }
   ]
 }
