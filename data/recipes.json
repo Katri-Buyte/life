@@ -4745,6 +4745,1316 @@
         "fiber": 3.5
       },
       "macrosEstimated": "partial"
+    },
+    {
+      "id": "chicken-caesar-smashed-tacos",
+      "title": "Chicken Caesar smashed tacos",
+      "category": "mains",
+      "description": "Chicken mince pressed onto mini wraps and seared, then topped with melted cheese, shredded romaine, light Caesar dressing and parmesan.",
+      "added": "2026-11-30",
+      "servings": 1,
+      "prepMinutes": 5,
+      "cookMinutes": 8,
+      "tags": [
+        "chicken",
+        "high protein",
+        "quick",
+        "single serving"
+      ],
+      "source": {
+        "name": "Rhi-Defined Coaching on Instagram",
+        "url": "https://www.instagram.com/p/DfhH7vJASi7/?img_index=2"
+      },
+      "image": "images/chicken-caesar-smashed-tacos.jpg",
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "chicken mince",
+          "note": "raw"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "mini soft taco wraps"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "small romaine lettuce",
+          "note": "shredded"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "light cheddar",
+          "note": "grated"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "light Caesar dressing"
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "item": "parmesan",
+          "note": "grated"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "olive oil"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt and pepper",
+          "note": "if you like"
+        }
+      ],
+      "steps": [
+        "Split the mince in two and press each half thinly over one side of a wrap, right to the edges. Season.",
+        "Heat the oil in a pan over medium-high heat. Cook the tacos mince side down for 3 to 4 minutes until the chicken is cooked through and browned.",
+        "Flip, scatter the cheddar over the chicken and toast the wrap side for about 1 minute while the cheese melts.",
+        "Toss the lettuce with the Caesar dressing, pile it onto the tacos and finish with the parmesan."
+      ],
+      "notes": "The post gives only the ingredients and macros (full recipes are sent by DM), so the steps here are worked out from the ingredient list. Macros are from the post; fibre is estimated. The photo also shows diced bacon, which is not in the list or the macros.",
+      "macros": {
+        "calories": 428,
+        "protein": 42,
+        "carbs": 28,
+        "fat": 16,
+        "fiber": 3
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "peri-peri-chicken-wraps",
+      "title": "Peri peri chicken wraps",
+      "category": "mains",
+      "description": "Peri peri seasoned chicken strips in two high-protein mini wraps with an avocado and cottage cheese smash, red onion, cheese and peri peri mayo.",
+      "added": "2026-11-30",
+      "servings": 1,
+      "prepMinutes": 10,
+      "cookMinutes": 8,
+      "tags": [
+        "chicken",
+        "high protein",
+        "quick",
+        "single serving"
+      ],
+      "source": {
+        "name": "Rhi-Defined Coaching on Instagram",
+        "url": "https://www.instagram.com/p/DfhH7vJASi7/?img_index=3"
+      },
+      "image": "images/peri-peri-chicken-wraps.jpg",
+      "ingredients": [
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "chicken breast",
+          "note": "raw"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "high-protein low-carb mini wraps",
+          "note": "about 50 g in total"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "avocado"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "cottage cheese"
+        },
+        {
+          "qty": 0.25,
+          "unit": "",
+          "item": "red onion",
+          "note": "finely diced"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "light grated cheese"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "peri peri mayonnaise"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "peri peri seasoning"
+        }
+      ],
+      "steps": [
+        "Cut the chicken into strips and coat with the peri peri seasoning.",
+        "Cook in a hot non-stick pan for 5 to 6 minutes, turning, until golden and cooked through.",
+        "Mash the avocado with the cottage cheese.",
+        "Warm the wraps in the pan. Spread with the avocado mix, add the chicken, red onion and cheese, and drizzle with the peri peri mayo."
+      ],
+      "notes": "The post gives only the ingredients and macros (full recipes are sent by DM), so the steps here are worked out from the ingredient list. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 398,
+        "protein": 44,
+        "carbs": 18,
+        "fat": 18,
+        "fiber": 5
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "korean-beef-bulgogi-rice-bowl",
+      "title": "Creamy Korean beef bulgogi rice bowl",
+      "category": "mains",
+      "description": "Sticky soy and ginger beef mince over white rice with a creamy gochujang mayo drizzle, spring onion and sesame seeds.",
+      "added": "2026-11-30",
+      "servings": 1,
+      "prepMinutes": 5,
+      "cookMinutes": 10,
+      "tags": [
+        "beef",
+        "rice",
+        "high protein",
+        "quick",
+        "single serving",
+        "meal prep"
+      ],
+      "source": {
+        "name": "Rhi-Defined Coaching on Instagram",
+        "url": "https://www.instagram.com/p/DfhH7vJASi7/?img_index=4"
+      },
+      "image": "images/korean-beef-bulgogi-rice-bowl.jpg",
+      "ingredients": [
+        {
+          "qty": 125,
+          "unit": "g",
+          "item": "lean beef mince"
+        },
+        {
+          "qty": 0.25,
+          "unit": "",
+          "item": "onion",
+          "note": "diced"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "garlic clove",
+          "note": "crushed"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "grated ginger"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "reduced-salt soy sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "brown sugar"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "sesame oil"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "cooked white rice"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "gochujang sauce",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "light mayonnaise",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "rice vinegar",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "honey",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "spring onion",
+          "note": "sliced",
+          "group": "To finish"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "sesame seeds",
+          "note": "a sprinkle",
+          "group": "To finish"
+        }
+      ],
+      "steps": [
+        "Brown the mince in a hot pan with the onion, breaking it up, for 4 to 5 minutes.",
+        "Add the garlic and ginger and cook for 1 minute. Stir in the soy sauce, brown sugar and sesame oil and cook until sticky and glazed.",
+        "Mix the gochujang, mayonnaise, rice vinegar and honey, loosening with a few drops of water.",
+        "Serve the beef over the rice, drizzle with the sauce and top with spring onion and sesame seeds."
+      ],
+      "notes": "The post gives only the ingredients and macros (full recipes are sent by DM), so the steps here are worked out from the ingredient list. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 422,
+        "protein": 35,
+        "carbs": 40,
+        "fat": 14,
+        "fiber": 1.5
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "loaded-mash-chicken-bowl",
+      "title": "Loaded mash chicken bowl",
+      "category": "mains",
+      "description": "BBQ chicken with red onion on creamy mashed potato, topped with melted cheese, crispy bacon and parsley.",
+      "added": "2026-11-30",
+      "servings": 1,
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "tags": [
+        "chicken",
+        "potatoes",
+        "high protein",
+        "single serving",
+        "comfort food"
+      ],
+      "source": {
+        "name": "Rhi-Defined Coaching on Instagram",
+        "url": "https://www.instagram.com/p/DfhH7vJASi7/?img_index=5"
+      },
+      "image": "images/loaded-mash-chicken-bowl.jpg",
+      "ingredients": [
+        {
+          "qty": 125,
+          "unit": "g",
+          "item": "chicken breast",
+          "note": "raw"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "potatoes"
+        },
+        {
+          "qty": 7.5,
+          "unit": "g",
+          "item": "light butter"
+        },
+        {
+          "qty": 40,
+          "unit": "ml",
+          "item": "semi-skimmed milk"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "red onion",
+          "note": "diced"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "garlic clove",
+          "note": "crushed"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "chicken stock"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "BBQ sauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "Worcestershire sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "bacon rasher",
+          "note": "diced"
+        },
+        {
+          "qty": 17.5,
+          "unit": "g",
+          "item": "reduced-fat cheddar",
+          "note": "grated"
+        },
+        {
+          "qty": 7.5,
+          "unit": "g",
+          "item": "mozzarella",
+          "note": "grated"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt and pepper"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "fresh parsley",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        "Peel and cube the potatoes, boil for 15 minutes until soft, drain and mash with the butter and milk. Season.",
+        "Fry the bacon in a pan until crisp and set aside.",
+        "In the same pan soften the red onion and garlic, add the diced chicken and brown it.",
+        "Add the stock, BBQ sauce and Worcestershire sauce and simmer for 8 to 10 minutes until the chicken is cooked and the sauce is thick.",
+        "Spoon the chicken over the mash, scatter with both cheeses and let them melt (under the grill or with a lid on). Top with the bacon and parsley."
+      ],
+      "notes": "The post gives only the ingredients and macros (full recipes are sent by DM), so the steps here are worked out from the ingredient list. Macros are from the post; fibre is estimated. The photo is served with broccolini, which is not in the list or the macros.",
+      "macros": {
+        "calories": 432,
+        "protein": 48,
+        "carbs": 42,
+        "fat": 10,
+        "fiber": 5
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "honey-sesame-chicken-bowl",
+      "title": "Honey sesame chicken bowl",
+      "category": "mains",
+      "description": "Crispy cornflour-coated chicken tossed in a sticky honey, soy and sesame sauce, served over rice with broccoli.",
+      "added": "2026-11-30",
+      "servings": 1,
+      "prepMinutes": 10,
+      "cookMinutes": 12,
+      "tags": [
+        "chicken",
+        "rice",
+        "high protein",
+        "quick",
+        "single serving"
+      ],
+      "source": {
+        "name": "Rhi-Defined Coaching on Instagram",
+        "url": "https://www.instagram.com/p/DfhH7vJASi7/?img_index=6"
+      },
+      "image": "images/honey-sesame-chicken-bowl.jpg",
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "chicken breast",
+          "note": "raw, cubed"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tsp",
+          "item": "cornflour"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "onion powder"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt and pepper",
+          "note": "a pinch"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "olive oil"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "broccoli",
+          "note": "cut into florets"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "spring onion",
+          "note": "thinly sliced"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "sesame seeds"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "cooked white rice",
+          "note": "shown in the photo but not in the post's list; amount estimated from the carbs"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "honey",
+          "group": "Sauce"
+        },
+        {
+          "qty": 8,
+          "unit": "ml",
+          "item": "reduced-salt soy sauce",
+          "group": "Sauce"
+        },
+        {
+          "qty": 0.25,
+          "unit": "",
+          "item": "garlic clove",
+          "note": "crushed",
+          "group": "Sauce"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "sesame oil",
+          "group": "Sauce"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "white vinegar",
+          "group": "Sauce"
+        },
+        {
+          "qty": 40,
+          "unit": "ml",
+          "item": "chicken stock",
+          "group": "Sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "cornflour",
+          "note": "mixed with 1 tsp water",
+          "group": "Sauce"
+        }
+      ],
+      "steps": [
+        "Toss the chicken with the cornflour, garlic powder, onion powder, salt and pepper.",
+        "Heat the oil in a non-stick pan and fry the chicken for 6 to 8 minutes until golden and cooked through. Steam or pan-fry the broccoli until just tender.",
+        "Simmer the honey, soy sauce, garlic, sesame oil, vinegar and stock for 1 minute, stir in the cornflour and water and cook until glossy and thick.",
+        "Toss the chicken in the sauce. Serve over the rice with the broccoli, spring onion and sesame seeds."
+      ],
+      "notes": "The post gives only the ingredients and macros (full recipes are sent by DM), so the steps here are worked out from the ingredient list. Macros are from the post; fibre is estimated.",
+      "macros": {
+        "calories": 398,
+        "protein": 41,
+        "carbs": 42,
+        "fat": 7,
+        "fiber": 2
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "chicken-chukauni",
+      "title": "Chicken chukauni",
+      "category": "mains",
+      "description": "Nepali-style spiced pan-fried chicken with red onion and coriander, folded through garlicky Greek yogurt and finished with a hot mustard seed and turmeric oil.",
+      "added": "2026-11-30",
+      "servings": 2,
+      "prepMinutes": 25,
+      "cookMinutes": 12,
+      "tags": [
+        "chicken",
+        "yogurt",
+        "high protein",
+        "quick"
+      ],
+      "source": {
+        "name": "Diya (diyaeatswell) on Instagram, recipe by Aathira Sethumadhavan",
+        "url": "https://www.instagram.com/p/DeXVpcGiJR5/"
+      },
+      "image": "images/chicken-chukauni.jpg",
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "boneless chicken",
+          "note": "thigh recommended, cut into small cubes",
+          "group": "Chicken"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "ginger-garlic paste",
+          "group": "Chicken"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Chicken"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "pepper",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "Kashmiri chilli powder",
+          "note": "or paprika",
+          "group": "Chicken"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "turmeric",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "lemon juice",
+          "group": "Chicken"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "oil",
+          "note": "a light brush or spray, for frying",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "small onion",
+          "note": "thinly sliced, red is best",
+          "group": "Mix"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "green chilli",
+          "note": "1 to 2, chopped, optional",
+          "group": "Mix"
+        },
+        {
+          "qty": 3,
+          "unit": "tbsp",
+          "item": "fresh coriander",
+          "note": "chopped, divided",
+          "group": "Mix"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Greek yogurt",
+          "group": "Yogurt base"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "garlic paste",
+          "group": "Yogurt base"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Yogurt base"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "sugar",
+          "group": "Yogurt base"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tbsp",
+          "item": "mustard oil",
+          "note": "or any neutral oil",
+          "group": "Tadka"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "turmeric",
+          "group": "Tadka"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Tadka"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "mustard seeds",
+          "group": "Tadka"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "fenugreek seeds",
+          "note": "optional",
+          "group": "Tadka"
+        }
+      ],
+      "steps": [
+        "Mix the chicken with the ginger-garlic paste, salt, pepper, chilli powder, turmeric and lemon juice. Rest for 10 to 15 minutes.",
+        "Brush or spray a pan with very little oil and pan-fry the chicken on medium-high heat until golden brown and cooked through. Transfer to a bowl.",
+        "Add the sliced onion, chillies and half the coriander to the chicken. Mix and set aside.",
+        "In another bowl, whisk the yogurt with the garlic paste, salt and sugar until smooth and creamy.",
+        "Heat the mustard oil until smoking hot. Turn off the heat and add the mustard seeds, fenugreek seeds, turmeric and paprika.",
+        "Pour the hot oil into the yogurt and swirl gently to keep the streaks.",
+        "Pour the yogurt over the chicken and mix gently. Finish with the rest of the coriander. Serve with rotis or rice."
+      ],
+      "notes": "The post gives no servings or macros: 2 servings is assumed and the macros are estimated with skinless thigh and 2% Greek yogurt, without the rotis or rice. 1 US cup of yogurt is rounded to 250 g.",
+      "macros": {
+        "calories": 460,
+        "protein": 51,
+        "carbs": 11,
+        "fat": 23,
+        "fiber": 1.5
+      },
+      "macrosEstimated": true
+    },
+    {
+      "id": "italian-carbonara",
+      "title": "Authentic Italian carbonara",
+      "category": "mains",
+      "description": "Classic carbonara with no cream: pasta tossed with crispy guanciale or bacon, egg yolks, pecorino, black pepper and pasta water.",
+      "added": "2026-11-30",
+      "servings": 3,
+      "prepMinutes": 10,
+      "cookMinutes": 15,
+      "tags": [
+        "pasta",
+        "pork",
+        "quick",
+        "italian"
+      ],
+      "source": {
+        "name": "Argi's Kitchen on Instagram",
+        "url": "https://www.instagram.com/p/DdMfkEFSGL2/"
+      },
+      "image": "images/italian-carbonara.jpg",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "pasta of your choice",
+          "note": "wholewheat spaghetti in the post"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "egg yolks"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "guanciale or bacon",
+          "note": "in pieces"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "pecorino",
+          "note": "grated, plus extra to serve; see the note on the amount"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "freshly ground black pepper"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "pasta water",
+          "note": "about 2 to 3 ladles"
+        }
+      ],
+      "steps": [
+        "Fry the guanciale or bacon in a dry pan over medium heat until crisp. Keep a little aside for serving and take the pan off the heat.",
+        "Boil the pasta in salted water until al dente. Keep a mug of the pasta water before draining.",
+        "Whisk the egg yolks with the pecorino and plenty of black pepper.",
+        "Add the pasta to the pan with the guanciale, off the heat. Pour in the yolk mixture and toss quickly, adding pasta water a little at a time until the sauce is creamy.",
+        "Serve with more pecorino, the extra crispy guanciale and black pepper."
+      ],
+      "notes": "Translated from Greek. The post lists 350 to 400 g of pecorino, which is far more than usual for 250 g of pasta, so 80 g is used here; add more to taste. The post gives the ingredients and serving tips but not the method, so the steps are the standard carbonara method. Macros are estimated for 3 servings with bacon and all its fat kept in the pan; guanciale is higher in fat.",
+      "macros": {
+        "calories": 800,
+        "protein": 34,
+        "carbs": 56,
+        "fat": 48,
+        "fiber": 6.5
+      },
+      "macrosEstimated": true
+    },
+    {
+      "id": "oreo-swiss-roll-cake",
+      "title": "High-protein Oreo Swiss roll",
+      "category": "sweets",
+      "description": "A light chocolate sponge made with Greek yogurt and protein powder, rolled around a whipped filling and topped with protein frosting and crushed Oreos.",
+      "added": "2026-11-30",
+      "servings": 12,
+      "prepMinutes": 25,
+      "cookMinutes": 13,
+      "tags": [
+        "high protein",
+        "chocolate",
+        "baking",
+        "low calorie"
+      ],
+      "source": {
+        "name": "Nick Kazamias on Instagram",
+        "url": "https://www.instagram.com/p/Dfgepdbl954/"
+      },
+      "image": "images/oreo-swiss-roll-cake.jpg",
+      "ingredients": [
+        {
+          "qty": 170,
+          "unit": "g",
+          "item": "0% Greek yogurt",
+          "group": "Wet"
+        },
+        {
+          "qty": 120,
+          "unit": "ml",
+          "item": "warm water",
+          "note": "up to",
+          "group": "Wet"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "medium eggs",
+          "group": "Wet"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "plain flour",
+          "group": "Dry"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "oat flour or blended oats",
+          "group": "Dry"
+        },
+        {
+          "qty": 1,
+          "unit": "scoop",
+          "item": "vanilla or chocolate protein powder",
+          "note": "about 30 g",
+          "group": "Dry"
+        },
+        {
+          "qty": 48,
+          "unit": "g",
+          "item": "granulated sugar substitute",
+          "group": "Dry"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "item": "dark or black cocoa powder",
+          "group": "Dry"
+        },
+        {
+          "qty": 4,
+          "unit": "g",
+          "item": "baking powder",
+          "group": "Dry"
+        },
+        {
+          "qty": 2,
+          "unit": "g",
+          "item": "baking soda",
+          "group": "Dry"
+        },
+        {
+          "qty": 1,
+          "unit": "g",
+          "item": "salt",
+          "group": "Dry"
+        },
+        {
+          "qty": 144,
+          "unit": "g",
+          "item": "zero-sugar whipped topping",
+          "note": "Cool Whip in the post; use a light whipped cream",
+          "group": "Filling"
+        },
+        {
+          "qty": 0.5,
+          "unit": "scoop",
+          "item": "vanilla protein powder",
+          "note": "about 15 g",
+          "group": "Frosting"
+        },
+        {
+          "qty": 56,
+          "unit": "g",
+          "item": "0% Greek yogurt",
+          "group": "Frosting"
+        },
+        {
+          "qty": 24,
+          "unit": "g",
+          "item": "icing sugar substitute",
+          "group": "Frosting"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Oreo cookies",
+          "note": "crushed",
+          "group": "Topping"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 175°C.",
+        "Mix the yogurt and eggs. Mix the dry ingredients separately, combine the two and add the warm water gradually until smooth and pourable.",
+        "Chill the batter for 15 minutes, then spread it in a 23 x 33 cm tin lined with baking paper.",
+        "Bake for 11 to 13 minutes until just set. Roll the warm cake up in the paper and let it cool.",
+        "Unroll, spread with the whipped topping and roll back up.",
+        "Mix the frosting ingredients, spread over the roll and add the crushed Oreos.",
+        "Chill for at least 1 hour and slice into 12."
+      ],
+      "notes": "Oven temperature and tin size converted from 350°F and 9 x 13 inches. Macros are per slice when cut into 12 (the whole roll is about 948 kcal and 85 g protein) and come from the post; fibre is estimated. Swapping Cool Whip for another topping changes them slightly.",
+      "macros": {
+        "calories": 79,
+        "protein": 7,
+        "carbs": 9,
+        "fat": 2,
+        "fiber": 0.5
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "cookie-dough-balls",
+      "title": "Cookie dough balls",
+      "category": "snacks",
+      "description": "No-bake peanut butter and almond flour cookie dough balls with mini chocolate chips, dipped in chocolate and finished with sea salt.",
+      "added": "2026-11-30",
+      "servings": 12,
+      "prepMinutes": 20,
+      "cookMinutes": 0,
+      "tags": [
+        "no bake",
+        "peanut butter",
+        "chocolate",
+        "freezer friendly"
+      ],
+      "source": {
+        "name": "Noa Williams on Instagram",
+        "url": "https://www.instagram.com/p/Df3kDa0zjPX/"
+      },
+      "image": "images/cookie-dough-balls.jpg",
+      "ingredients": [
+        {
+          "qty": 125,
+          "unit": "g",
+          "item": "natural peanut butter",
+          "note": "½ US cup"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "almond flour",
+          "note": "½ US cup"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "oats",
+          "note": "¼ US cup, or more almond flour"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "vanilla protein powder",
+          "note": "¼ US cup"
+        },
+        {
+          "qty": 50,
+          "unit": "ml",
+          "item": "honey or maple syrup"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "sea salt",
+          "note": "plus extra to sprinkle"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "mini chocolate chips"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "milk",
+          "note": "only if the dough is dry"
+        },
+        {
+          "qty": 70,
+          "unit": "g",
+          "item": "chocolate",
+          "note": "60 to 80 g",
+          "group": "Chocolate coating"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "coconut oil",
+          "group": "Chocolate coating"
+        }
+      ],
+      "steps": [
+        "Mix the peanut butter, vanilla and honey or maple syrup. Add the almond flour, protein powder, oats and salt and mix until a dough forms.",
+        "If the dough feels a little dry, add 1 tbsp milk and mix again until it holds together.",
+        "Fold through the mini chocolate chips, roll into 12 balls and freeze for 15 to 20 minutes.",
+        "Melt the chocolate with the coconut oil and dip each ball in. Sprinkle with sea salt and refrigerate until set.",
+        "Store in the fridge or freezer."
+      ],
+      "notes": "US cups converted to grams, so weigh rather than scoop. Macros are per ball and come from the post; fibre is estimated.",
+      "macros": {
+        "calories": 103,
+        "protein": 4.5,
+        "carbs": 8.3,
+        "fat": 6,
+        "fiber": 1
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "creamy-garlic-cheesy-chicken-potatoes",
+      "title": "Creamy garlic cheesy chicken and potatoes",
+      "category": "mains",
+      "description": "Sheet pan meal prep: seasoned chicken breast and thigh roasted over crispy potatoes, then stirred into a creamy garlic and herb cheese sauce on the hot tray.",
+      "added": "2026-11-30",
+      "servings": 8,
+      "prepMinutes": 20,
+      "cookMinutes": 47,
+      "tags": [
+        "chicken",
+        "potatoes",
+        "meal prep",
+        "high protein",
+        "one dish"
+      ],
+      "source": {
+        "name": "Jalal on Instagram",
+        "url": "https://www.instagram.com/p/Df5FylFNOof/"
+      },
+      "image": "images/creamy-garlic-cheesy-chicken-potatoes.jpg",
+      "ingredients": [
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "chicken breast",
+          "note": "raw, cubed",
+          "group": "Chicken"
+        },
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "boneless chicken thighs",
+          "note": "raw, cubed",
+          "group": "Chicken"
+        },
+        {
+          "qty": 3,
+          "unit": "tsp",
+          "item": "salt",
+          "group": "Chicken"
+        },
+        {
+          "qty": 5,
+          "unit": "tsp",
+          "item": "Italian herbs",
+          "group": "Chicken"
+        },
+        {
+          "qty": 4,
+          "unit": "tsp",
+          "item": "garlic powder",
+          "group": "Chicken"
+        },
+        {
+          "qty": 4,
+          "unit": "tsp",
+          "item": "onion powder",
+          "group": "Chicken"
+        },
+        {
+          "qty": 4,
+          "unit": "tsp",
+          "item": "paprika",
+          "note": "4 to 5 tsp",
+          "group": "Chicken"
+        },
+        {
+          "qty": 6,
+          "unit": "tsp",
+          "item": "olive oil",
+          "group": "Chicken"
+        },
+        {
+          "qty": 1600,
+          "unit": "g",
+          "item": "potatoes",
+          "note": "raw, cubed",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "red onion",
+          "note": "chopped; in the method but not the ingredient list, amount assumed",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 3,
+          "unit": "tsp",
+          "item": "Italian herbs",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 3,
+          "unit": "tsp",
+          "item": "garlic powder",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "chilli flakes",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 3,
+          "unit": "tsp",
+          "item": "paprika",
+          "group": "Potatoes"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "cooking spray",
+          "note": "or 3 tsp olive oil",
+          "group": "Potatoes"
+        },
+        {
+          "qty": 400,
+          "unit": "ml",
+          "item": "milk or evaporated milk",
+          "note": "400 to 450 ml",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "light garlic and herb cream cheese",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "grated mozzarella",
+          "note": "or any cheese",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "fresh parsley",
+          "note": "finely chopped",
+          "group": "Creamy sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "grated parmesan",
+          "note": "optional",
+          "group": "Creamy sauce"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 200°C. Cube the chicken breast and thighs, season with the chicken spices and oil, and set aside.",
+        "Spread the potatoes and red onion on a large, deep, lined oven tray (about 41 x 36 cm). Season with the potato spices and cooking spray and bake for 20 to 22 minutes. They do not need to be fully cooked.",
+        "Spread the chicken over the potatoes in a single layer, spray with cooking spray and bake for another 25 minutes until cooked and juicy.",
+        "Take the tray out and add the milk, cream cheese and a good handful of mozzarella.",
+        "Mix everything on the hot tray until the cheese has melted and the sauce is creamy; the heat of the tray thickens it.",
+        "Garnish with parsley and parmesan and divide into 8 portions."
+      ],
+      "notes": "Macros are from the post; fibre is estimated. Needs a very large tray; halve the recipe for a normal oven tray.",
+      "macros": {
+        "calories": 536,
+        "protein": 52,
+        "carbs": 44,
+        "fat": 17,
+        "fiber": 4
+      },
+      "macrosEstimated": "partial"
+    },
+    {
+      "id": "steak-creamy-mushroom-pepper-sauce",
+      "title": "Steak with creamy garlic mushroom and pepper sauce",
+      "category": "mains",
+      "description": "Pan-seared steak with a lighter creamy mushroom, garlic and black pepper sauce, served with parmesan roast potatoes.",
+      "added": "2026-11-30",
+      "servings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 40,
+      "tags": [
+        "beef",
+        "steak",
+        "potatoes",
+        "high protein"
+      ],
+      "source": {
+        "name": "Cook with Courtney on Instagram",
+        "url": "https://www.instagram.com/p/Df72kPTOUMK/"
+      },
+      "image": "images/steak-creamy-mushroom-pepper-sauce.jpg",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "steaks",
+          "note": "any cut you like"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "medium potatoes"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "parmesan",
+          "note": "grated, for the potatoes"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "olive oil",
+          "note": "a drizzle"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "chestnut mushrooms",
+          "note": "a whole punnet, sliced",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "garlic cloves",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "beef stock pot",
+          "note": "or 1 stock cube",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": 300,
+          "unit": "ml",
+          "item": "water",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "light cream cheese",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "cornflour",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt and plenty of pepper",
+          "group": "Mushroom sauce"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "Worcestershire sauce",
+          "note": "a dash",
+          "group": "Mushroom sauce"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 200°C. Cut the potatoes into chunks, toss with a drizzle of olive oil, salt and grated parmesan and roast for 35 to 40 minutes, turning once, until golden.",
+        "Take the steaks out of the fridge, pat dry and season. Sear in a very hot pan for 2 to 4 minutes per side, depending on thickness and how you like them, then rest on a plate.",
+        "In the same pan, fry the mushrooms until browned, then add the chopped garlic for 1 minute.",
+        "Add the stock pot and most of the water and simmer for 5 minutes. Mix the cornflour with the rest of the water, stir it in and cook until thickened.",
+        "Stir in the cream cheese, a dash of Worcestershire sauce, salt and plenty of black pepper. Serve the steaks with the sauce and potatoes."
+      ],
+      "notes": "The post lists only the ingredients, so the steps are worked out from them, and a punnet of mushrooms is taken as 250 g. Macros are estimated for 2 servings with a 200 g sirloin steak each, 600 g potatoes in total, 1 tbsp olive oil and 20 g parmesan.",
+      "macros": {
+        "calories": 750,
+        "protein": 56,
+        "carbs": 57,
+        "fat": 30,
+        "fiber": 7
+      },
+      "macrosEstimated": true
     }
   ]
 }
