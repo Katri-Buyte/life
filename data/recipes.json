@@ -6055,6 +6055,88 @@
         "fiber": 7
       },
       "macrosEstimated": true
+    },
+    {
+      "id": "trahanas-feta-butter",
+      "title": "Trahanas with feta and butter",
+      "category": "soups-legumes",
+      "description": "Classic Greek sour trahanas soup, cooked with butter and finished with crumbled feta.",
+      "added": "2026-12-05",
+      "servings": 4,
+      "prepMinutes": 2,
+      "cookMinutes": 15,
+      "tags": [
+        "greek",
+        "soup",
+        "trahanas",
+        "feta",
+        "vegetarian"
+      ],
+      "source": {
+        "name": "Gratsani",
+        "url": "https://www.gratsani.gr/el/syntages/trahanas-me-feta-kai-voytyro"
+      },
+      "image": "https://www.gratsani.gr/sites/default/files/traxanas.jpg",
+      "ingredients": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "sour trahanas",
+          "note": "2 cups in the original"
+        },
+        {
+          "qty": 1.5,
+          "unit": "l",
+          "item": "water",
+          "note": "6 cups in the original"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "about 28 g"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "feta",
+          "note": "crumbled, to taste (macros assume 120 g)"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "extra butter or olive oil",
+          "note": "optional, to serve"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "bread",
+          "note": "optional, in pieces, to serve"
+        }
+      ],
+      "steps": [
+        "Put the water in a pot over medium heat.",
+        "When the water starts to warm, add the trahanas, salt and butter.",
+        "Stir constantly with a wooden spoon so it does not stick.",
+        "After a short while, add the crumbled feta.",
+        "Keep stirring until the soup comes to the boil and thickens.",
+        "Serve with a little melted butter or a few drops of olive oil, and pieces of bread if you like."
+      ],
+      "notes": "The source gives no times, no feta amount and no macros. Cups are converted at about 150 g trahanas and 250 ml water per cup. Macros are estimated per serving (4) with 120 g feta in total, without the optional butter, oil or bread.",
+      "macros": {
+        "calories": 390,
+        "protein": 13,
+        "carbs": 52,
+        "fat": 14,
+        "fiber": 3
+      },
+      "macrosEstimated": true
     }
   ]
 }
