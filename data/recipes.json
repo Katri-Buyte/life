@@ -6212,6 +6212,95 @@
         "fiber": 1
       },
       "macrosEstimated": false
+    },
+    {
+      "id": "healthy-oat-crepes",
+      "title": "Healthy oat crêpes",
+      "category": "breakfast",
+      "description": "Light crêpes made mostly with oat flour, low fat milk and a touch of maple syrup, blended in seconds.",
+      "added": "2026-12-05",
+      "servings": 9,
+      "prepMinutes": 10,
+      "cookMinutes": 15,
+      "tags": [
+        "crepes",
+        "breakfast",
+        "oats",
+        "vegetarian"
+      ],
+      "source": {
+        "name": "Cooking Classy",
+        "url": "https://www.cookingclassy.com/healthy-oat-crepes/"
+      },
+      "image": "https://www.cookingclassy.com/wp-content/uploads/2025/01/oat-crepes-3.jpg",
+      "ingredients": [
+        {
+          "qty": 355,
+          "unit": "ml",
+          "item": "low fat milk",
+          "note": "with plant milk, use a few tablespoons less"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "large eggs"
+        },
+        {
+          "qty": 1.5,
+          "unit": "tbsp",
+          "item": "maple syrup"
+        },
+        {
+          "qty": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "qty": 160,
+          "unit": "g",
+          "item": "oat flour"
+        },
+        {
+          "qty": 29,
+          "unit": "g",
+          "item": "all-purpose flour",
+          "note": "3 tbsp"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "qty": 28,
+          "unit": "g",
+          "item": "butter",
+          "note": "2 tbsp, melted"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "avocado or olive oil spray",
+          "note": "for the pan"
+        }
+      ],
+      "steps": [
+        "Put the milk, eggs, maple syrup and vanilla in a blender, then add the oat flour, plain flour, salt and melted butter.",
+        "Blend on low for about 10 seconds, until combined.",
+        "Heat a 25 cm non-stick pan over medium heat and spray it lightly with oil.",
+        "Pour in a little under 80 ml of batter and quickly tilt and swirl the pan to coat the bottom thinly.",
+        "Cook until golden underneath, flip with a spatula and cook until the other side is just golden. Lower the heat a little if needed.",
+        "Move to a wire rack and repeat with the rest of the batter. Keep warm in a tea towel or fold into quarters and stack. The batter thickens as it rests, so thin it with a few tablespoons of milk if needed."
+      ],
+      "notes": "Makes 9 crêpes; one serving is 1 crêpe. Macros are from the source, per crêpe, without fillings.",
+      "macros": {
+        "calories": 157,
+        "protein": 6,
+        "carbs": 18,
+        "fat": 7,
+        "fiber": 1
+      },
+      "macrosEstimated": false
     }
   ]
 }
