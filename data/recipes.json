@@ -6137,6 +6137,81 @@
         "fiber": 3
       },
       "macrosEstimated": true
+    },
+    {
+      "id": "basic-crepes",
+      "title": "Basic crêpes",
+      "category": "breakfast",
+      "description": "Simple thin crêpes from everyday ingredients, for sweet or savoury fillings.",
+      "added": "2026-12-05",
+      "servings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 20,
+      "tags": [
+        "crepes",
+        "breakfast",
+        "vegetarian",
+        "quick"
+      ],
+      "source": {
+        "name": "Allrecipes",
+        "url": "https://www.allrecipes.com/recipe/16383/basic-crepes/"
+      },
+      "image": "https://www.allrecipes.com/thmb/ZHgHX2Ik92JDHEXpifkcm2lpXeI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/16383-basic-crepes-VAT-006-2x1-37bd3a71a64b4d05b2b527227b760430.jpg",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "large eggs"
+        },
+        {
+          "qty": 120,
+          "unit": "ml",
+          "item": "milk"
+        },
+        {
+          "qty": 120,
+          "unit": "ml",
+          "item": "water"
+        },
+        {
+          "qty": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "qty": 125,
+          "unit": "g",
+          "item": "all-purpose flour"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "melted, about 28 g"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "oil",
+          "note": "a little, for the pan"
+        }
+      ],
+      "steps": [
+        "Whisk the eggs, milk, water and salt in a large bowl. Add the flour and melted butter and whisk hard until the batter is smooth and pourable.",
+        "Heat a lightly oiled frying pan over medium-high heat. Pour in about 60 ml of batter per crêpe and tilt the pan in a circle so it spreads evenly.",
+        "Cook 1 to 2 minutes, until the top is no longer wet and the bottom is light brown. Loosen the edge with a spatula, flip, and cook about 1 minute more.",
+        "Serve hot."
+      ],
+      "notes": "Makes 8 crêpes, 2 per serving. US cups converted: 1/2 cup = 120 ml, 1 cup flour = 125 g. Macros are from the source, per serving, without fillings.",
+      "macros": {
+        "calories": 216,
+        "protein": 7,
+        "carbs": 25,
+        "fat": 9,
+        "fiber": 1
+      },
+      "macrosEstimated": false
     }
   ]
 }
